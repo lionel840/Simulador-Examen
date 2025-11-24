@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Examen</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            text-align: center;
+        }
+        .question {
+            margin-bottom: 20px;
+        }
+        .question p {
+            font-size: 18px;
+        }
+        .answers {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .answers li {
+            margin: 10px 0;
+        }
+        button {
+            display: block;
+            width: 200px;
+            margin: 20px auto;
+            padding: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Simulador de Examen</h1>
+    <form id="examForm">
+        <!-- Pregunta 1 -->
+        <div class="question">
+            <p>1. ¿Qué ley se menciona en el documento como base para las contrataciones públicas?</p>
+            <ul class="answers">
+                <li><input type="radio" name="q1" value="A"> A) Ley N° 29016</li>
+                <li><input type="radio" name="q1" value="B"> B) Ley N° 32069</li>
+                <li><input type="radio" name="q1" value="C"> C) Ley N° 30739</li>
+                <li><input type="radio" name="q1" value="D"> D) Ley N° 27369</li>
+                <li><input type="radio" name="q1" value="E"> E) Ley N° 35000</li>
+            </ul>
+        </div>
+
+        <!-- Pregunta 2 -->
+        <div class="question">
+            <p>2. ¿Qué se debe incluir en el contrato de consorcio según el documento?</p>
+            <ul class="answers">
+                <li><input type="radio" name="q2" value="A"> A) Solo la firma del representante común</li>
+                <li><input type="radio" name="q2" value="B"> B) Información mínima sobre los integrantes del consorcio</li>
+                <li><input type="radio" name="q2" value="C"> C) Solo las condiciones de pago</li>
+                <li><input type="radio" name="q2" value="D"> D) Información sobre la cuantía de la contratación</li>
+                <li><input type="radio" name="q2" value="E"> E) Ninguna de las anteriores</li>
+            </ul>
+        </div>
+
+        <!-- Pregunta 3 -->
+        <div class="question">
+            <p>3. ¿Cuál es el porcentaje mínimo de la oferta económica para una contratación de servicios de mantenimiento vial?</p>
+            <ul class="answers">
+                <li><input type="radio" name="q3" value="A"> A) 70%</li>
+                <li><input type="radio" name="q3" value="B"> B) 80%</li>
+                <li><input type="radio" name="q3" value="C"> C) 90%</li>
+                <li><input type="radio" name="q3" value="D"> D) 95%</li>
+                <li><input type="radio" name="q3" value="E"> E) 100%</li>
+            </ul>
+        </div>
+
+        <!-- Pregunta 4 -->
+        <div class="question">
+            <p>4. ¿Qué documento se utiliza para la contratación de consultorías y servicios de mantenimiento vial?</p>
+            <ul class="answers">
+                <li><input type="radio" name="q4" value="A"> A) Convocatoria del procedimiento de selección</li>
+                <li><input type="radio" name="q4" value="B"> B) Acta de adjudicación</li>
+                <li><input type="radio" name="q4" value="C"> C) Contrato de consorcio</li>
+                <li><input type="radio" name="q4" value="D"> D) Bases estándar del procedimiento de selección</li>
+                <li><input type="radio" name="q4" value="E"> E) Registro de proveedores</li>
+            </ul>
+        </div>
+
+        <!-- Pregunta 5 -->
+        <div class="question">
+            <p>5. ¿Qué se debe hacer si un postor no presenta la documentación requerida para la evaluación?</p>
+            <ul class="answers">
+                <li><input type="radio" name="q5" value="A"> A) Se le permite corregir la documentación</li>
+                <li><input type="radio" name="q5" value="B"> B) Se le otorga una segunda oportunidad para presentar los documentos</li>
+                <li><input type="radio" name="q5" value="C"> C) Su oferta es descalificada</li>
+                <li><input type="radio" name="q5" value="D"> D) La oferta se evalúa parcialmente</li>
+                <li><input type="radio" name="q5" value="E"> E) No se le permite participar en el proceso</li>
+            </ul>
+        </div>
+
+        <!-- Pregunta 6 -->
+        <div class="question">
+            <p>6. ¿Qué tipo de garantía se exige para la contratación de servicios de consultoría de obras?</p>
+            <ul class="answers">
+                <li><input type="radio" name="q6" value="A"> A) Fideicomiso</li>
+                <li><input type="radio" name="q6" value="B"> B) Carta fianza financiera</li>
+                <li><input type="radio" name="q6" value="C"> C) Contrato de seguro</li>
+                <li><input type="radio" name="q6" value="D"> D) Retención de pago</li>
+                <li><input type="radio" name="q6" value="E"> E) Todas las anteriores</li>
+            </ul>
+        </div>
+
+        <!-- Pregunta 7 -->
+        <div class="question">
+            <p>7. ¿Cuál es el plazo para la presentación de recursos de apelación después de otorgada la buena pro?</p>
+            <ul class="answers">
+                <li><input type="radio" name="q7" value="A"> A) 5 días hábiles</li>
+                <li><input type="radio" name="q7" value="B"> B) 7 días hábiles</li>
+                <li><input type="radio" name="q7" value="C"> C) 8 días hábiles</li>
+                <li><input type="radio" name="q7" value="D"> D) 10 días hábiles</li>
+                <li><input type="radio" name="q7" value="E"> E) 15 días hábiles</li>
+            </ul>
+        </div>
+
+        <!-- Pregunta 8 -->
+        <div class="question">
+            <p>8. ¿Qué debe incluir un consorcio al presentar su oferta?</p>
+            <ul class="answers">
+                <li><input type="radio" name="q8" value="A"> A) Promesa de consorcio y firmas digitalizadas</li>
+                <li><input type="radio" name="q8" value="B"> B) Solo la carta fianza</li>
+                <li><input type="radio" name="q8" value="C"> C) Solo los documentos personales</li>
+                <li><input type="radio" name="q8" value="D"> D) Solo las condiciones de pago</li>
+                <li><input type="radio" name="q8" value="E"> E) Ninguna de las anteriores</li>
+            </ul>
+        </div>
+
+        <!-- Pregunta 9 -->
+        <div class="question">
+            <p>9. ¿En qué documento se detalla el procedimiento para la presentación de ofertas?</p>
+            <ul class="answers">
+                <li><input type="radio" name="q9" value="A"> A) En el contrato de consorcio</li>
+                <li><input type="radio" name="q9" value="B"> B) En las bases estándar</li>
+                <li><input type="radio" name="q9" value="C"> C) En la promesa de consorcio</li>
+                <li><input type="radio" name="q9" value="D"> D) En la resolución de adjudicación</li>
+                <li><input type="radio" name="q9" value="E"> E) En la ficha técnica</li>
+            </ul>
+        </div>
+
+        <!-- Pregunta 10 -->
+        <div class="question">
+            <p>10. ¿Qué debe hacer un postor cuando su oferta económica supera la cuantía de la contratación?</p>
+            <ul class="answers">
+                <li><input type="radio" name="q10" value="A"> A) Reducir la oferta económica inmediatamente</li>
+                <li><input type="radio" name="q10" value="B"> B) Aceptar la reducción de la oferta por parte de los evaluadores</li>
+                <li><input type="radio" name="q10" value="C"> C) Solicitar la ampliación de la certificación presupuestaria</li>
+                <li><input type="radio" name="q10" value="D"> D) Anular la oferta</li>
+                <li><input type="radio" name="q10" value="E"> E) Proponer nuevas condiciones del contrato</li>
+            </ul>
+        </div>
+
+        <button type="button" onclick="checkAnswers()">Verificar respuestas</button>
+    </form>
+    
+    <script>
+        function checkAnswers() {
+            const correctAnswers = {
+                q1: { answer: 'B', explanation: 'La Ley N° 32069 es la Ley General de Contrataciones Públicas.' },
+                q2: { answer: 'B', explanation: 'El contrato de consorcio debe incluir información sobre los integrantes del consorcio.' },
+                q3: { answer: 'C', explanation: 'El porcentaje mínimo de la oferta económica es 90% de la cuantía de la contratación.' },
+                q4: { answer: 'D', explanation: 'Las bases estándar del procedimiento de selección son el documento utilizado.' },
+                q5: { answer: 'C', explanation: 'Si un postor no presenta la documentación requerida, su oferta será descalificada.' },
+                q6: { answer: 'E', explanation: 'Se requiere fideicomiso, carta fianza, contrato de seguro o retención de pago como garantía.' },
+                q7: { answer: 'C', explanation: 'El plazo para la presentación de apelaciones es de 8 días hábiles.' },
+                q8: { answer: 'A', explanation: 'El consorcio debe incluir una promesa de consorcio con firmas digitalizadas.' },
+                q9: { answer: 'B', explanation: 'El procedimiento para la presentación de ofertas se detalla en las bases estándar.' },
+                q10: { answer: 'C', explanation: 'Cuando la oferta económica supera la cuantía, el postor debe solicitar la ampliación de la certificación presupuestaria.' }
+            };
+
+            const form = document.getElementById('examForm');
+            const questions = form.querySelectorAll('.question');
+            let result = "";
+
+            questions.forEach((question, index) => {
+                const questionName = question.querySelector('p').innerText.split(' ')[0].toLowerCase();
+                const selectedAnswer = question.querySelector('input[type="radio"]:checked');
+                
+                if (selectedAnswer) {
+                    const isCorrect = selectedAnswer.value === correctAnswers[questionName].answer;
+                    result += `<p><strong>Pregunta ${index + 1}:</strong> ${isCorrect ? 'Correcta' : 'Incorrecta'}<br>`;
+                    result += `<strong>Respuesta seleccionada:</strong> ${selectedAnswer.value} <br>`;
+                    result += `<strong>Respuesta correcta:</strong> ${correctAnswers[questionName].answer}<br>`;
+                    result += `<strong>Explicación:</strong> ${correctAnswers[questionName].explanation}</p><hr>`;
+                }
+            });
+
+            document.body.innerHTML += `<div style="border: 1px solid #000; padding: 20px;">${result}</div>`;
+        }
+    </script>
+</body>
+</html>
